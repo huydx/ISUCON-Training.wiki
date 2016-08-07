@@ -1,0 +1,8 @@
+- http://diary.sorah.jp/2015/11/02/isucon5f 
+- http://yapcasia.org/2015/talk/show/86ebd212-fab3-11e4-8f5a-8ab37d574c3a
+- http://memo.sugyan.com/entry/20151031/1446296175
+- http://tagomoris.hatenablog.com/entry/2015/07/10/131140
+- http://catatsuy.hateblo.jp/entry/2014/11/09/160926
+- http://dekotech.dekokun.info/entry/2015/10/30/094612
+- http://d.hatena.ne.jp/tmatsuu/20150815/1439643715
+- http://d.hatena.ne.jp/tmatsuu/20150815/1439643715
